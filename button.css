@@ -1,0 +1,21 @@
+.arrow-button {
+    /* Transparent background */
+    background-color: transparent;
+
+    /* Size */
+    height: 20px;
+    width: 20px;
+}
+.arrow-button--l {
+    /* Edges */
+    border-bottom: 1px solid #d1d5db;
+    border-left: 1px solid #d1d5db;
+    transform: translateX(25%) rotate(45deg);
+}
+.myButton {
+    background:url(butt.jpg) no-repeat;
+    cursor:pointer;
+    width: 120px;
+    height: 120px;
+    border: none;
+}

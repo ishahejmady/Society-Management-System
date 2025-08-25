@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home Page</title>
+  <link rel="stylesheet" type="text/css" href="homepage.css">
+</head>
+<body>
+    <div class="bgimage">
+        <div class="menu">
+
+            <div class="leftmenu"> <h4> SOCIETY YARD </h4> </div>
+
+        </div>
+
+    </div>
+    <div class="homecontent">
+        <center>
+        <input type="button" id="admin" class="btn" value="ADMIN">
+        <input type="button" id="security" class="btn2" value="SECURITY">
+        </center>
+      </div>
+
+    <script>
+
+      document.getElementById('admin').onclick= function(){
+        location.href= "adminlogin.php"
+      };
+    
+    document.getElementById('security').onclick= function(){
+        location.href= "securitylogin.php"};
+  </script>
+
+</body>
+</html>
